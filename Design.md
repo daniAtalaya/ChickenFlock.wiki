@@ -1,6 +1,40 @@
-## **Narrative**
+## **Narrative structure**
+
+![Screenshot_2](https://user-images.githubusercontent.com/99949318/156932276-db29ea29-006a-4f9e-8830-1d07f55508ab.png)
+
 Guerrilla War begins by showing us how, with the help of a motorboat, we enter an island chased by combat helicopters. It is in this small animation where they show us our two protagonists.
 
 The island, according to the game itself, is besieged by an army that obeys a cruel king. The goal of our protagonists is to free the island from any danger, putting an end to the army and the tyranny of the king.
 ![Screenshot_1](https://user-images.githubusercontent.com/99949318/156932232-4b988d4b-9361-4264-a567-56cdecee6af9.png)
+
+## **Analysis of each level**
+
+Regarding the difficulty of the game, this can be modified in the menu, having three different possibilities (easy, normal, hard), in this same menu, on the other hand, you could also decide in which area to start playing, being able to choose from the 1 to 9, being 10 not accessible.
+
+
+As for the items, we only have the weapons with which we started the game, which are a rifle and grenades, although it is true that you can ride tanks, which are more vehicles than objects.
+On the other hand, there are several types of power-ups, specifically 9 different ones. Each power-up has a different sprite with which to differentiate them.
+
+L-Launch bullets: This buff lasts until you die and allows you to use the grenades and the firearm at the same time, being able to destroy objects with the firearm (without the buff you could only break objects with the grenade).
+F-Flame-throwing:
+B-High-power exploding grenade
+S-3-way bullet
+T-Explosive
+C-Clearing bomb
+K: Kills every enemy on screen
+N: Bonus points
+live-up
+
+![Screenshot_4](https://user-images.githubusercontent.com/99949318/156932475-d3ccd69b-c2d0-4b92-916e-8613a1d2e40f.png)
+![Screenshot_3](https://user-images.githubusercontent.com/99949318/156932476-94596256-a374-4c34-8ebf-2e44020e61a2.png)
+
+There are several types of enemies, among which are:
+-Green Soldiers
+-Red and yellow soldiers (drop power-ups)
+-Tanks (some throw flames, others shoot bullets)
+-Helicopters
+
+![Screenshot_5](https://user-images.githubusercontent.com/99949318/156932504-5bf49853-1bb4-4a44-b259-ebbf9e72527a.png)
+
+In area number one, which is the one we are going to replicate, the boss is a combat helicopter, which, throughout the battle, will be shooting soldiers at us at the same time that it shoots at us.
 
