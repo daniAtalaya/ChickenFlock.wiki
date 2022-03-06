@@ -1,1 +1,2 @@
-Welcome to the colibri-studios-GuerrillaWar wiki!
+# Welcome to the Colibri Studios Wiki!
+
