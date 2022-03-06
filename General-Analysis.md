@@ -8,6 +8,7 @@ The genre’s origins come from the game developed in 1987 by SNK, Bermuda Trian
 ![image](https://user-images.githubusercontent.com/99950334/156938851-9e8294f3-fe9f-44df-b0a1-126587fcef44.png)
 
 
+
 GAME´S HISTORY
 ***
 
