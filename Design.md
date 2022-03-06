@@ -9,6 +9,7 @@ The island, according to the game itself, is besieged by an army that obeys a cr
 
 ## **Analysis of each level**
 
+![Screenshot_6](https://user-images.githubusercontent.com/99949318/156932643-c5717b3c-4e98-4357-b5cb-5faa8b8589a6.png)
 Regarding the difficulty of the game, this can be modified in the menu, having three different possibilities (easy, normal, hard), in this same menu, on the other hand, you could also decide in which area to start playing, being able to choose from the 1 to 9, being 10 not accessible.
 
 
@@ -37,4 +38,49 @@ There are several types of enemies, among which are:
 ![Screenshot_5](https://user-images.githubusercontent.com/99949318/156932504-5bf49853-1bb4-4a44-b259-ebbf9e72527a.png)
 
 In area number one, which is the one we are going to replicate, the boss is a combat helicopter, which, throughout the battle, will be shooting soldiers at us at the same time that it shoots at us.
+
+## **Gameplay**
+
+The main mechanics of the game is to shoot, either at enemies or barricades in order to advance, the scoring system, on the other hand, is not based only on killing enemies but also on rescuing people, which give you money if you rescue them "pass above” but, on the other hand, they take it from you if you kill them.
+The player, or players (there can be a local cooperative of up to 2 players) has a total of 4 lives, these can be lost being attacked by the enemy, and since there is no life bar, you die in one hit.
+
+As for the necessary objects, they will be the following:
+-Weapons
+*Bullet
+*Grenade
+*Flamethrower
+-Enemies
+* Soldiers
+*Green
+*Yellow
+*Reds
+*Tanks
+*Helicopters
+boss
+-Characters
+*player 1
+*player 2
+-Kidnapped
+-Power-up
+*L
+*F
+*C
+*K
+*T
+*S
+*B
+*N
+*Live
+-Structures
+*Walls
+*Trees
+*rocks
+*destructible
+
+As for events, the main cinematic, the menu, the battle against the boss and the death counter.
+
+
+controls
+
+Finally, the issue of controls. In the original NES manual, it had common controls in other games, a crosshead to move the character and the classic action buttons A and B, to launch grenades and shoot respectively. Select the button to see the lives you have and your score. And the classic start to pause the game.
 
