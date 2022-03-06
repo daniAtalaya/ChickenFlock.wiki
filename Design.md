@@ -84,14 +84,14 @@ As for the necessary objects, they will be the following:
 * Power-up
 
 *L
-*F
-*C
-*K
-*T
-*S
-*B
-*N
-*Live
+-F
+-C
+-K
+-T
+-S
+-B
+-N
+-Live
 
 * Structures
 
