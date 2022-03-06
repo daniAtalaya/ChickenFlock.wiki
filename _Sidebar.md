@@ -1,6 +1,6 @@
 ## Index
 
-1. [Landing Page](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/wiki)
+1. [Landing Page](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/wiki/Landing-Page)
 
 2. [General Analysis](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/wiki/General-Analysis)
 
