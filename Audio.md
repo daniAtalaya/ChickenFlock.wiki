@@ -5,10 +5,9 @@
 
 [2. Credit](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/02_Credit.ogg)
 
-![3. Start](https://user-images.githubusercontent.com/99949434/156937509-94862bf3-7c49-4fa8-9f0f-c76af9c43b46.png)
+[3. Start](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/03_Start.ogg)
 
-
-![inicio gw](https://user-images.githubusercontent.com/99949434/156918514-358752dd-1770-4c57-97c1-5e690b2bfefb.png)
+![start gw](https://user-images.githubusercontent.com/99949434/156937580-31e74f1f-61a9-4e97-822a-003cea649ae0.png)
 
 [4. Area 1 Music](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/04_Advance-_Area-1_-4_-5_.ogg)
 
