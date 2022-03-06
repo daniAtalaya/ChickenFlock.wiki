@@ -45,8 +45,11 @@ In area number one, which is the one we are going to replicate, the boss is a co
 The main mechanics of the game is to shoot, either at enemies or barricades in order to advance, the scoring system, on the other hand, is not based only on killing enemies but also on rescuing people, which give you money if you rescue them "pass above” but, on the other hand, they take it from you if you kill them.
 The player, or players (there can be a local cooperative of up to 2 players) has a total of 4 lives, these can be lost being attacked by the enemy, and since there is no life bar, you die in one hit.
 
+![Screenshot_7](https://user-images.githubusercontent.com/99949318/156932940-12c87615-3eda-4da4-acb7-8c0f3c00925b.png)
+
 As for the necessary objects, they will be the following:
--Weapons
+
+* Weapons
 
 *Bullet
 
@@ -54,9 +57,9 @@ As for the necessary objects, they will be the following:
 
 *Flamethrower
 
--Enemies
+* Enemies
 
-* Soldiers
+*Soldiers
 
 *Green
 
@@ -68,17 +71,17 @@ As for the necessary objects, they will be the following:
 
 *Helicopters
 
-boss
+* Boss
 
--Characters
+* Characters
 
 *player 1
 
 *player 2
 
--Kidnapped
+* Kidnapped
 
--Power-up
+* Power-up
 
 *L
 *F
@@ -90,7 +93,7 @@ boss
 *N
 *Live
 
--Structures
+* Structures
 
 *Walls
 
@@ -103,8 +106,15 @@ boss
 
 As for events, the main cinematic, the menu, the battle against the boss and the death counter.
 
-
-controls
+## **Controls**
 
 Finally, the issue of controls. In the original NES manual, it had common controls in other games, a crosshead to move the character and the classic action buttons A and B, to launch grenades and shoot respectively. Select the button to see the lives you have and your score. And the classic start to pause the game.
+
+![Screenshot_8](https://user-images.githubusercontent.com/99949318/156932995-e5d7e6ea-1124-4ab4-a7cf-17bb1948e100.png)
+
+By not having an NES or a PC-compatible controller, the controls should be adapted to a keyboard and mouse, specifically a keyboard.
+Regarding this, we are also going to be a bit classic to avoid confusion.
+W(up),A(left),S(down),D(right), will be the movement crosshairs. By proximity, Q(grenade), E(rifle), substituting the A and B of the controller. The start will be the Enter key, and finally, the selection will be the Tab key.
+
+
 
