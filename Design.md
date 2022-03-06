@@ -114,7 +114,7 @@ Finally, the issue of controls. In the original NES manual, it had common contro
 
 On the other hand, the controls this game had for SNK arcade were almost the same as the NES ones, however, intead of a crosshead, SNK had joysticks for moving. Action buttons were the exact same.
 
-![Screenshot_8](https://user-images.githubusercontent.com/99949318/156933893-aeb93bb9-d226-4c11-9a29-bdcba98f52cd.png)
+![Screenshot_9](https://user-images.githubusercontent.com/99949318/156933920-ff66ab79-f630-4ea1-b36e-915366d9b862.png)
 
 By not having an NES or a PC-compatible controller, the controls should be adapted to a keyboard and mouse, specifically a keyboard.
 Regarding this, we are also going to be a bit classic to avoid confusion.
