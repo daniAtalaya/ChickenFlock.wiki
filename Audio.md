@@ -5,7 +5,8 @@
 
 [2. Credit](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/02_Credit.ogg)
 
-[3. Start](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/03_Start.ogg)
+![3. Start](https://user-images.githubusercontent.com/99949434/156937509-94862bf3-7c49-4fa8-9f0f-c76af9c43b46.png)
+
 
 ![inicio gw](https://user-images.githubusercontent.com/99949434/156918514-358752dd-1770-4c57-97c1-5e690b2bfefb.png)
 
