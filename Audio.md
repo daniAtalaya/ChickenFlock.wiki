@@ -21,6 +21,11 @@
 
 ![map gw](https://user-images.githubusercontent.com/99949434/156918809-cce2bdf4-7f41-4caa-9ab8-809dc13f0b1c.jpg)
 
+[7. Game over](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/11_Game-Over.ogg)
+
+![game over gw](https://user-images.githubusercontent.com/99949434/156919354-227736bf-da0a-49c0-8ad5-f45c0f183c12.png)
+
+
 
 
 
