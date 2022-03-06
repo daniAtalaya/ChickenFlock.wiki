@@ -1,4 +1,4 @@
-## **General Music**
+# **General Music**
 [1. Demo](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/01_Demo.ogg)
 
 ![inicio gw](https://user-images.githubusercontent.com/99949434/156918024-d700e312-7ae7-4565-aea7-7ec4fc95c780.png)
@@ -26,7 +26,27 @@
 ![game over gw](https://user-images.githubusercontent.com/99949434/156919354-227736bf-da0a-49c0-8ad5-f45c0f183c12.png)
 
 ***
-## SFX Sounds
+# SFX Sounds
+
+## Weapon
+[Shoot 1](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Shoot.wav)
+
+[Shoot 2](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Shoot%202.wav)
+
+[Shoot 3](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Shoot%203.wav)
+
+[Shoot 4](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Shoot%204.wav)
+
+## Explosions
+[Small Explosion](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Small%20explosion.wav)
+
+[Big Explosion 1](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Big%20explosion%201.wav)
+
+[Big Explosion 2](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Big%20explosion%202.wav)
+
+[Granade Explosion 1](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Explosion%20granade%201.wav)
+
+[Granade Explosion 2](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Explosion%20https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Explosion%20granade%202.wavgranade%202.wav)
 
 
 
