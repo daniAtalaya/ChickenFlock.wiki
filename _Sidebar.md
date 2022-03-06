@@ -9,3 +9,5 @@
 4. [UI](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/wiki/UI)
 
 5. [Audio](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/wiki/Audio)
+
+6. [Art](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/wiki/Art)
