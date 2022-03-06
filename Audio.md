@@ -46,7 +46,18 @@
 
 [Granade Explosion 1](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Explosion%20granade%201.wav)
 
-[Granade Explosion 2](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Explosion%20https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Explosion%20granade%202.wavgranade%202.wav)
+[Granade Explosion 2](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Explosion%20granade%202.wavgranade%202.wav)
+
+[Tank Explosion](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Tank%20explosion.wav)
+
+[Helicopter Explosion](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Helicopter%20explosion.wav)
+
+## Objects on the air
+
+[Throw Granade 1](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Throw%20of%20a%20granade.wav)
+
+[Throw Granade 2](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/Throw%20of%20a%20granade%202.wav)
+
 
 
 
