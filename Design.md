@@ -10,6 +10,7 @@ The island, according to the game itself, is besieged by an army that obeys a cr
 ## **Analysis of each level**
 
 ![Screenshot_6](https://user-images.githubusercontent.com/99949318/156932643-c5717b3c-4e98-4357-b5cb-5faa8b8589a6.png)
+
 Regarding the difficulty of the game, this can be modified in the menu, having three different possibilities (easy, normal, hard), in this same menu, on the other hand, you could also decide in which area to start playing, being able to choose from the 1 to 9, being 10 not accessible.
 
 
@@ -46,22 +47,39 @@ The player, or players (there can be a local cooperative of up to 2 players) has
 
 As for the necessary objects, they will be the following:
 -Weapons
+
 *Bullet
+
 *Grenade
+
 *Flamethrower
+
 -Enemies
+
 * Soldiers
+
 *Green
+
 *Yellow
+
 *Reds
+
 *Tanks
+
 *Helicopters
+
 boss
+
 -Characters
+
 *player 1
+
 *player 2
+
 -Kidnapped
+
 -Power-up
+
 *L
 *F
 *C
@@ -71,11 +89,17 @@ boss
 *B
 *N
 *Live
+
 -Structures
+
 *Walls
+
 *Trees
+
 *rocks
+
 *destructible
+
 
 As for events, the main cinematic, the menu, the battle against the boss and the death counter.
 
