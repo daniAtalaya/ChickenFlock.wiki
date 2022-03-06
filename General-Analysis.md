@@ -1,4 +1,4 @@
-## **GENRE**
+## **Genre**
 
 Guerrilla War is a war vertically automatic scrolling shooter game, which means that the character moves forward automatically (in this case in a vertical direction). It’s different for common ones that are bases in space, in this case it’s a walking man who shoots other enemies by walking through the path and also trying to not be killed by them by dodging the bullets. This type of game requires quick answers, reflexes and memorizing how the levels are can also help you.
 
@@ -8,7 +8,7 @@ The genre’s origins come from the game developed in 1987 by SNK, Bermuda Trian
 
 
 
-## **GAME´S HISTORY**
+## **Game's history**
 
 Guerrilla War was released by SNK in 1987 following the format of Ikari Warriors (another shooting game). Using eight-way rotary joysticks, the game allowed players to move their character in one direction while rotating the joystick in order to shoot in another.
 
