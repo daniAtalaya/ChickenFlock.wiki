@@ -1,4 +1,21 @@
 ## **General Music**
-[1.Demo](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/main/01_Demo.ogg)
+[1. Demo](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/01_Demo.ogg)
 
 ![inicio gw](https://user-images.githubusercontent.com/99949434/156918024-d700e312-7ae7-4565-aea7-7ec4fc95c780.png)
+
+[2. Credit](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/02_Credit.ogg)
+
+[3. Start](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/03_Start.ogg)
+
+![inicio gw](https://user-images.githubusercontent.com/99949434/156918514-358752dd-1770-4c57-97c1-5e690b2bfefb.png)
+
+[4. Area 1 Music](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/04_Advance-_Area-1_-4_-5_.ogg)
+
+![lv 1 gw](https://user-images.githubusercontent.com/99949434/156918542-cf681d8e-f8c0-4336-87f4-0b4c3f5eecdd.png)
+
+[5. Boss Area 1](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/05_Boss.ogg)
+
+![boss lv 1 gw](https://user-images.githubusercontent.com/99949434/156918557-affaea56-315e-4efd-8b27-5571de6eea16.png)
+
+
+
