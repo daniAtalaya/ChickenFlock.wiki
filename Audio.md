@@ -17,5 +17,10 @@
 
 ![boss lv 1 gw](https://user-images.githubusercontent.com/99949434/156918557-affaea56-315e-4efd-8b27-5571de6eea16.png)
 
+[6. Map](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/07_Map.ogg)
+
+![map gw](https://user-images.githubusercontent.com/99949434/156918809-cce2bdf4-7f41-4caa-9ab8-809dc13f0b1c.jpg)
+
+
 
 
