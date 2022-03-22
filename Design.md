@@ -67,10 +67,16 @@ In area number one, which is the one we are going to replicate, the boss is a co
 
 ## **Gameplay**
 
-The main mechanics of the game is to shoot, either at enemies or barricades in order to advance, the scoring system, on the other hand, is not based only on killing enemies but also on rescuing people, which give you money if you rescue them "pass above” but, on the other hand, they take it from you if you kill them.
+As a normal shooter, the main mechanics of the game is to shoot, either at enemies or barricades in order to advance. Some rocks are placed through the map in order to stop you, however, I will always throw grenades for destroying them and go forward.
+The scoring system, on the other hand, is not based only on killing enemies but also on rescuing people, which gives you money if you rescue them (passing above) but, on the other hand, they take it from you if you kill them.
+
+![descarga](https://user-images.githubusercontent.com/99949318/159541242-e0ac66eb-4757-49a0-8819-df0b1d4b394b.jpg)
+
 The player, or players (there can be a local cooperative of up to 2 players) has a total of 4 lives, these can be lost being attacked by the enemy, and since there is no life bar, you die in one hit.
 
 ![Screenshot_7](https://user-images.githubusercontent.com/99949318/156932940-12c87615-3eda-4da4-acb7-8c0f3c00925b.png)
+
+The game camera follows the player's position, so you can not go back or beyond(exit camera vision).
 
 As for the necessary objects, they will be the following:
 
@@ -108,15 +114,9 @@ As for the necessary objects, they will be the following:
 
 * Power-up
 
-*L
--F
--C
--K
--T
--S
--B
--N
--Live
+-Flame-thrower
+-Launches bullets
+-Tank
 
 * Structures
 
@@ -140,6 +140,7 @@ Finally, the issue of controls. In the original NES manual, it had common contro
 On the other hand, the controls this game had for the SNK arcade were almost the same as the NES ones, however, instead of a crosshead, SNK had joysticks for moving. Action buttons were the exact same.
 
 ![Screenshot_9](https://user-images.githubusercontent.com/99949318/156933920-ff66ab79-f630-4ea1-b36e-915366d9b862.png)
+<img width="759" alt="2022-03-22" src="https://user-images.githubusercontent.com/99949318/159540558-a808df56-540c-4f98-8c68-d9f557d1e714.png">
 
 By not having an NES or a PC-compatible controller, the controls should be adapted to a keyboard and mouse, specifically a keyboard.
 Regarding this, we are also going to be a bit classic to avoid confusion.
