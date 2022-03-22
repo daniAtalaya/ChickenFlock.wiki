@@ -14,18 +14,26 @@ The island, according to the game itself, is besieged by an army that obeys a cr
 Regarding the difficulty of the game, this can be modified in the menu, having three different possibilities (easy, normal, hard), in this same menu, on the other hand, you could also decide in which area to start playing, being able to choose from the 1 to 9, being 10 not accessible.
 
 
-As for the items, we only have the weapons with which we started the game, which are a rifle and grenades, although it is true that you can ride tanks, which are more vehicles than objects.
+As for the items, we only have the weapons with which we started the game, which is a rifle and grenades, although it is true that you can ride tanks, which are more vehicles than objects.
 On the other hand, there are several types of power-ups, specifically 9 different ones. Each power-up has a different sprite with which to differentiate them.
 
-L-Launch bullets: This buff lasts until you die and allows you to use the grenades and the firearm at the same time, being able to destroy objects with the firearm (without the buff you could only break objects with the grenade).
-F-Flame-throwing:
-B-High-power exploding grenade
-S-3-way bullet
-T-Explosive
-C-Clearing bomb
-K: Kills every enemy on screen
-N: Bonus points
-live-up
+Launch bullets: This buff lasts until you die and allows you to use the grenades and the firearm at the same time, being able to destroy objects with the firearm (without the buff you could only break objects with the grenade).
+
+Flame-throwing: can destroy objects, but cannot go throw them. The range is longer than launcher bullets. This power-up lasts till you die.
+
+High-power exploding grenade: area of the exploding blast and destroyed area makes bigger.
+
+3-way bullet: rifle now go three different ways.
+
+Explosive: Similar to the launcher but it splits 3 ways.
+
+Clearing bomb: After pressing the action button it clears the screen from enemies. 
+
+Kills every enemy on screen
+
+Bonus points
+
+Live-up
 
 ![Screenshot_4](https://user-images.githubusercontent.com/99949318/156932475-d3ccd69b-c2d0-4b92-916e-8613a1d2e40f.png)
 ![Screenshot_3](https://user-images.githubusercontent.com/99949318/156932476-94596256-a374-4c34-8ebf-2e44020e61a2.png)
