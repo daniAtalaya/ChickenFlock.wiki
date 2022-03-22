@@ -19,11 +19,16 @@ On the other hand, there are several types of power-ups, specifically 9 differen
 
 Launch bullets: This buff lasts until you die and allows you to use the grenades and the firearm at the same time, being able to destroy objects with the firearm (without the buff you could only break objects with the grenade).
 
+<img width="79" alt="lanza misiles" src="https://user-images.githubusercontent.com/99949318/159540246-9dd38838-dc04-41b9-b577-e85767957108.png">
+
 Flame-throwing: can destroy objects, but cannot go throw them. The range is longer than launcher bullets. This power-up lasts till you die.
+
+<img width="64" alt="lanza llamas" src="https://user-images.githubusercontent.com/99949318/159540180-58c8dd46-84f0-475f-8115-a4e2676f6a37.png">
 
 Tank: this power-up enables you to control, drive, and shot with the tank.
 
-![Screenshot_5](https://discord.com/channels/951909985137356862/951909986626326538/955872395669938216)
+<img width="111" alt="tanque" src="https://user-images.githubusercontent.com/99949318/159540143-b0296d3e-6ca9-44fb-938e-7b06b0c10d4a.png">
+
 
 For the NES version, there are way more power-ups such as:
 
