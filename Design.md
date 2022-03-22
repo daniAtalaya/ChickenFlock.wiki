@@ -2,7 +2,7 @@
 
 ![Screenshot_2](https://user-images.githubusercontent.com/99949318/156932276-db29ea29-006a-4f9e-8830-1d07f55508ab.png)
 
-Guerrilla War begins by showing us how, with the help of a motorboat, we enter an island chased by combat helicopters. It is in this small animation where they show us our two protagonists.
+Guerrilla War begins by showing us how, with the help of a motorboat, we enter an island chased by combat helicopters. It is in this small animation that they show us our two protagonists.
 
 The island, according to the game itself, is besieged by an army that obeys a cruel king. The goal of our protagonists is to free the island from any danger, putting an end to the army and the tyranny of the king.
 ![Screenshot_1](https://user-images.githubusercontent.com/99949318/156932232-4b988d4b-9361-4264-a567-56cdecee6af9.png)
@@ -21,6 +21,12 @@ Launch bullets: This buff lasts until you die and allows you to use the grenades
 
 Flame-throwing: can destroy objects, but cannot go throw them. The range is longer than launcher bullets. This power-up lasts till you die.
 
+Tank: this power-up enables you to control, drive, and shot with the tank.
+
+![Screenshot_5](https://discord.com/channels/951909985137356862/951909986626326538/955872395669938216)
+
+For the NES version, there are way more power-ups such as:
+
 High-power exploding grenade: area of the exploding blast and destroyed area makes bigger.
 
 3-way bullet: rifle now go three different ways.
@@ -35,14 +41,20 @@ Bonus points
 
 Live-up
 
-![Screenshot_4](https://user-images.githubusercontent.com/99949318/156932475-d3ccd69b-c2d0-4b92-916e-8613a1d2e40f.png)
-![Screenshot_3](https://user-images.githubusercontent.com/99949318/156932476-94596256-a374-4c34-8ebf-2e44020e61a2.png)
 
-There are several types of enemies, among which are:
+There are also several types of enemies, among which are:
+
 -Green Soldiers
+
 -Red and yellow soldiers (drop power-ups)
+
 -Tanks (some throw flames, others shoot bullets)
+
 -Helicopters
+
+Every soldier, shoots, bullets, fire, or grenades. Kills, like any other enemy, by one hit, and it's the same all the way around. 
+
+What happens with tanks is similar to the soldiers. However, the tanks hold more damage from players.
 
 ![Screenshot_5](https://user-images.githubusercontent.com/99949318/156932504-5bf49853-1bb4-4a44-b259-ebbf9e72527a.png)
 
@@ -112,7 +124,7 @@ As for the necessary objects, they will be the following:
 *destructible
 
 
-As for events, the main cinematic, the menu, the battle against the boss and the death counter.
+As for events, the main cinematic, the menu, the battle against the boss, and the death counter.
 
 ## **Controls**
 
@@ -120,7 +132,7 @@ Finally, the issue of controls. In the original NES manual, it had common contro
 
 ![Screenshot_8](https://user-images.githubusercontent.com/99949318/156932995-e5d7e6ea-1124-4ab4-a7cf-17bb1948e100.png)
 
-On the other hand, the controls this game had for SNK arcade were almost the same as the NES ones, however, intead of a crosshead, SNK had joysticks for moving. Action buttons were the exact same.
+On the other hand, the controls this game had for the SNK arcade were almost the same as the NES ones, however, instead of a crosshead, SNK had joysticks for moving. Action buttons were the exact same.
 
 ![Screenshot_9](https://user-images.githubusercontent.com/99949318/156933920-ff66ab79-f630-4ea1-b36e-915366d9b862.png)
 
